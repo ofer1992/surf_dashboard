@@ -84,8 +84,46 @@
      <h1 class="section-title">
       Haifa
      </h1>
-     <div class="swell-summary-card" id="haifa-swell-card">
-      Forecast Unavailable
+     <div class="swell-card-wrapper">
+      <div class="swell-time">
+       Sat 26/12 08:00
+      </div>
+      <div class="swell-summary-card" id="haifa-swell-card">
+       <div class="swell-data-container" style="display: flex; gap: 15px;">
+        <div class="swell-item">
+         <div class="swell-label">
+          Wave Height
+         </div>
+         <div class="swell-value">
+          0.35m
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Period
+         </div>
+         <div class="swell-value">
+          4.69s
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Dir
+         </div>
+         <div class="swell-value">
+          286°
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Wind
+         </div>
+         <div class="swell-value">
+          2kt
+         </div>
+        </div>
+       </div>
+      </div>
      </div>
      <div class="buoy-summary-card" id="buoy-card">
       <div style="display: flex; gap: 15px; align-items: center;">
@@ -94,7 +132,7 @@
          Hadera Buoy
         </div>
         <div class="buoy-time">
-         2026-12-26 02:00 IST
+         2026-12-26 08:00 IST
         </div>
        </div>
        <div class="swell-item">
@@ -102,7 +140,7 @@
          Hs
         </div>
         <div class="swell-value">
-         0.4m
+         0.6m
         </div>
        </div>
        <div class="swell-item">
@@ -110,7 +148,7 @@
          Period
         </div>
         <div class="swell-value">
-         6.2s
+         4.6s
         </div>
        </div>
        <div class="swell-item">
@@ -118,7 +156,7 @@
          Hmax
         </div>
         <div class="swell-value">
-         0.5m
+         0.7m
         </div>
        </div>
       </div>
@@ -159,7 +197,7 @@
       </div>
       <div class="grid-item">
        <video class="video-js vjs-default-skin vjs-big-play-centered" controls="" id="meridian-cam" playsinline="" preload="auto">
-        <source src="https://s173.ipcamlive.com/streams//stream.m3u8" type="application/x-mpegURL"/>
+        <source src="https://s173.ipcamlive.com/streams/ad4tdwabrftflc5jj/stream.m3u8" type="application/x-mpegURL"/>
        </video>
       </div>
      </div>
@@ -170,8 +208,46 @@
      <h1 class="section-title">
       Tel Aviv
      </h1>
-     <div class="swell-summary-card" id="tlv-swell-card">
-      Forecast Unavailable
+     <div class="swell-card-wrapper">
+      <div class="swell-time">
+       Sat 26/12 08:00
+      </div>
+      <div class="swell-summary-card" id="tlv-swell-card">
+       <div class="swell-data-container" style="display: flex; gap: 15px;">
+        <div class="swell-item">
+         <div class="swell-label">
+          Wave Height
+         </div>
+         <div class="swell-value">
+          0.36m
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Period
+         </div>
+         <div class="swell-value">
+          4.82s
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Dir
+         </div>
+         <div class="swell-value">
+          294°
+         </div>
+        </div>
+        <div class="swell-item">
+         <div class="swell-label">
+          Wind
+         </div>
+         <div class="swell-value">
+          2kt
+         </div>
+        </div>
+       </div>
+      </div>
      </div>
     </div>
     <div class="card forecast-chart-card">
@@ -198,7 +274,7 @@
       </div>
       <div class="grid-item">
        <video class="video-js vjs-default-skin vjs-big-play-centered" controls="" id="yafo-cam" playsinline="" preload="auto">
-        <source src="https://s122.ipcamlive.com/streams//stream.m3u8" type="application/x-mpegURL"/>
+        <source src="https://s122.ipcamlive.com/streams/7afmafdnxp4tl5d32/stream.m3u8" type="application/x-mpegURL"/>
        </video>
       </div>
       <div class="grid-item">
@@ -322,8 +398,8 @@
             });
         }
 
-        createIsramarChart('isramarHaifaChart', [], [], [], []);
-        createIsramarChart('isramarTlvChart', [], [], [], []);
+        createIsramarChart('isramarHaifaChart', ["Sat 26/12 02:00", "Sat 26/12 05:00", "Sat 26/12 08:00", "Sat 26/12 11:00", "Sat 26/12 14:00", "Sat 26/12 17:00", "Sat 26/12 20:00", "Sat 26/12 23:00", "Sun 27/12 02:00", "Sun 27/12 05:00", "Sun 27/12 08:00", "Sun 27/12 11:00", "Sun 27/12 14:00", "Sun 27/12 17:00", "Sun 27/12 20:00", "Sun 27/12 23:00", "Mon 28/12 02:00", "Mon 28/12 05:00", "Mon 28/12 08:00", "Mon 28/12 11:00", "Mon 28/12 14:00", "Mon 28/12 17:00", "Mon 28/12 20:00", "Mon 28/12 23:00", "Tue 29/12 02:00", "Tue 29/12 05:00", "Tue 29/12 08:00", "Tue 29/12 11:00", "Tue 29/12 14:00", "Tue 29/12 17:00", "Tue 29/12 20:00", "Tue 29/12 23:00", "Wed 30/12 02:00", "Wed 30/12 05:00", "Wed 30/12 08:00", "Wed 30/12 11:00", "Wed 30/12 14:00", "Wed 30/12 17:00", "Wed 30/12 20:00", "Wed 30/12 23:00", "Thu 31/12 02:00"], [0.32, 0.34, 0.35, 0.36, 0.4, 0.44, 0.47, 0.49, 0.53, 0.59, 0.65, 0.67, 0.66, 0.64, 0.62, 0.59, 0.56, 0.52, 0.82, 1.38, 2.42, 2.29, 1.85, 1.76, 1.66, 1.48, 1.31, 1.17, 1.06, 0.96, 1.1, 1.03, 0.86, 0.74, 0.66, 0.63, 0.6, 0.59, 0.59, 0.59, 0.6], [5.06, 4.71, 4.69, 4.94, 5.21, 5.38, 5.5, 5.7, 6.09, 6.51, 6.75, 6.79, 6.73, 6.64, 6.55, 6.46, 6.34, 6.2, 4.31, 5.13, 6.53, 7.3, 7.7, 7.91, 8.09, 8.04, 7.72, 7.38, 7.08, 6.73, 5.69, 5.76, 5.77, 5.75, 5.66, 5.51, 5.47, 5.51, 5.62, 5.88, 6.22], [3.73, 1.46, 2.51, 5.03, 7.3, 4.57, 4.2, 3.55, 3.54, 3.96, 3.59, 3.17, 5.59, 6.86, 4.36, 3.53, 6.13, 10.47, 20.34, 20.92, 27.03, 18.72, 12.18, 13.18, 10.9, 7.03, 6.67, 4.48, 4.84, 10.52, 12.81, 10.32, 8.8, 6.09, 8.33, 2.35, 0.46, 1.58, 3.47, 4.47, 5.14]);
+        createIsramarChart('isramarTlvChart', ["Sat 26/12 02:00", "Sat 26/12 05:00", "Sat 26/12 08:00", "Sat 26/12 11:00", "Sat 26/12 14:00", "Sat 26/12 17:00", "Sat 26/12 20:00", "Sat 26/12 23:00", "Sun 27/12 02:00", "Sun 27/12 05:00", "Sun 27/12 08:00", "Sun 27/12 11:00", "Sun 27/12 14:00", "Sun 27/12 17:00", "Sun 27/12 20:00", "Sun 27/12 23:00", "Mon 28/12 02:00", "Mon 28/12 05:00", "Mon 28/12 08:00", "Mon 28/12 11:00", "Mon 28/12 14:00", "Mon 28/12 17:00", "Mon 28/12 20:00", "Mon 28/12 23:00", "Tue 29/12 02:00", "Tue 29/12 05:00", "Tue 29/12 08:00", "Tue 29/12 11:00", "Tue 29/12 14:00", "Tue 29/12 17:00", "Tue 29/12 20:00", "Tue 29/12 23:00", "Wed 30/12 02:00", "Wed 30/12 05:00", "Wed 30/12 08:00", "Wed 30/12 11:00", "Wed 30/12 14:00", "Wed 30/12 17:00", "Wed 30/12 20:00", "Wed 30/12 23:00", "Thu 31/12 02:00"], [0.35, 0.36, 0.36, 0.38, 0.42, 0.45, 0.47, 0.49, 0.53, 0.6, 0.65, 0.67, 0.66, 0.64, 0.61, 0.59, 0.56, 0.52, 1.11, 1.74, 2.43, 2.39, 2.09, 1.86, 1.63, 1.54, 1.32, 1.25, 1.18, 1.03, 0.96, 0.92, 0.86, 0.77, 0.74, 0.71, 0.7, 0.66, 0.63, 0.62, 0.63], [4.98, 4.79, 4.82, 5.07, 5.29, 5.42, 5.57, 5.81, 6.21, 6.63, 6.86, 6.91, 6.85, 6.74, 6.64, 6.54, 6.43, 6.23, 4.42, 5.51, 6.73, 7.39, 7.51, 7.84, 8.05, 7.48, 7.51, 6.95, 6.5, 6.45, 6.2, 6.02, 5.83, 5.69, 5.36, 5.19, 4.96, 5.09, 5.33, 5.64, 6.07], [5.36, 2.97, 2.35, 5.37, 8.31, 6.59, 6.95, 6.92, 6.17, 5.68, 4.26, 5.09, 7.72, 8.07, 5.46, 3.78, 9.2, 18.15, 23.07, 25.93, 26.03, 20.56, 17.02, 11.28, 14.99, 10.94, 16.64, 12.78, 12.75, 10.23, 8.08, 9.48, 9.47, 9.97, 9.76, 10.37, 10.77, 7.39, 4.33, 1.86, 0.55]);
     });
   </script>
   <script>
